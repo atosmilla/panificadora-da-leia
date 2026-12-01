@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Panificadora e Confeitaria da Léia | Barra Velha</title>
+<meta name="description" content="Pães, bolos, tortas, doces, salgados e café no Centro de Barra Velha. Aberto todos os dias, das 6h30 às 20h30. Encomendas pelo WhatsApp (47) 99727-4979.">
+<meta property="og:title" content="Panificadora e Confeitaria da Léia">
+<meta property="og:description" content="Um bom café, o seu melhor remédio. Centro de Barra Velha, aberto todos os dias.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#7a1f26">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23f5b51b'/%3E%3Ccircle cx='32' cy='32' r='23' fill='%23fff8e8'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-style='italic' font-weight='700' text-anchor='middle' fill='%23b3263a'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Nunito:wght@400;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#fffaf2;
+  --creme-2:#fbefdc;
+  --branco:#ffffff;
+  --vinho:#7a1f26;
+  --vinho-esc:#5a141b;
+  --framboesa:#b3263a;
+  --laranja:#e8782a;
+  --ouro:#f5b51b;
+  --cafe:#3d261a;
+  --cafe-2:#735847;
+  --linha:#efdfc4;
+  --sombra:0 14px 34px -18px rgba(90,48,20,.35);
+  --raio:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Nunito,system-ui,sans-serif;background:var(--creme);color:var(--cafe);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;color:var(--vinho-esc);font-weight:700}
+h2{font-size:clamp(1.9rem,4.2vw,2.7rem)}
+h3{font-size:1.3rem}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.script{font-family:Pacifico,cursive;font-weight:400;color:var(--framboesa)}
+.sobre-titulo{display:block;font-family:Pacifico,cursive;color:var(--laranja);font-size:1.15rem;margin-bottom:6px}
+.icone{width:1.15em;height:1.15em;flex:none;fill:currentColor}
+:focus-visible{outline:3px solid var(--laranja);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit;font-size:1rem;transition:transform .18s,box-shadow .18s,background .18s}
+.btn:hover{transform:translateY(-2px)}
+.btn-vinho{background:var(--vinho);color:#fff;box-shadow:0 10px 22px -10px rgba(122,31,38,.7)}
+.btn-vinho:hover{background:var(--vinho-esc)}
+.btn-linha{border-color:var(--vinho);color:var(--vinho)}
+.btn-linha:hover{background:#fff}
+.btn-ouro{background:var(--ouro);color:var(--vinho-esc)}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:rgba(255,250,242,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.topo{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.marca{display:flex;align-items:center;gap:11px;text-decoration:none}
+.marca-selo{width:46px;height:46px;border-radius:50%;background:#fff8e8;border:5px solid var(--ouro);display:grid;place-items:center;font-family:Pacifico,cursive;color:var(--framboesa);font-size:1.15rem;line-height:1;flex:none}
+.marca-nome{line-height:1.15}
+.marca-nome b{display:block;font-family:Fraunces,serif;color:var(--vinho-esc);font-size:1.12rem}
+.marca-nome small{display:block;color:var(--cafe-2);font-size:.72rem;letter-spacing:.04em}
+nav{display:flex;gap:28px}
+nav a{text-decoration:none;font-weight:700;font-size:.95rem}
+nav a:hover{color:var(--framboesa)}
+.topo .btn{padding:10px 20px;font-size:.92rem}
+
+/* toldo */
+.toldo{height:26px;background:repeating-linear-gradient(90deg,var(--vinho) 0 38px,#f2cf9b 38px 76px);-webkit-mask:radial-gradient(19px at 19px 7px,#000 98%,transparent) 0 0/38px 100%,linear-gradient(#000 0 0) top/100% 8px no-repeat;mask:radial-gradient(19px at 19px 7px,#000 98%,transparent) 0 0/38px 100%,linear-gradient(#000 0 0) top/100% 8px no-repeat}
+
+/* destaque */
+.hero{position:relative;background:radial-gradient(900px 500px at 85% 20%,#ffe7bd 0,transparent 65%),var(--creme)}
+.hero-grade{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;padding:48px 0 72px}
+.status{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--linha);border-radius:999px;padding:6px 16px;font-size:.88rem;font-weight:700;margin-bottom:22px}
+.status i{width:9px;height:9px;border-radius:50%;background:#a99484}
+.status.aberto i{background:#2f9e55;box-shadow:0 0 0 4px rgba(47,158,85,.18)}
+.status.fechado i{background:var(--framboesa)}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);letter-spacing:-.015em}
+h1 .script{display:block;font-size:.92em;line-height:1.45}
+.hero p.lead{font-size:1.15rem;color:var(--cafe-2);max-width:520px;margin:16px 0 28px}
+.botoes{display:flex;flex-wrap:wrap;gap:12px}
+.nota{display:inline-flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:28px;text-decoration:none;font-size:.93rem;color:var(--cafe-2)}
+.nota strong{font-family:Fraunces,serif;font-size:1.6rem;color:var(--vinho-esc)}
+.estrelas{--n:86%;font-size:1.2rem;letter-spacing:2px;background:linear-gradient(90deg,var(--ouro) var(--n),#e6d5b8 var(--n));-webkit-background-clip:text;background-clip:text;color:transparent}
+.nota u{text-underline-offset:3px}
+.selo{width:min(440px,100%);margin-inline:auto;display:block;filter:drop-shadow(0 26px 30px rgba(120,70,20,.22))}
+.vapor{animation:vapor 3.2s ease-in-out infinite}
+.vapor:nth-of-type(2){animation-delay:.6s}
+.vapor:nth-of-type(3){animation-delay:1.2s}
+@keyframes vapor{0%,100%{opacity:.25;transform:translateY(4px)}50%{opacity:1;transform:translateY(-4px)}}
+
+/* faixa */
+.faixa{background:var(--vinho);color:#fff6e6}
+.faixa ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:24px 0}
+.faixa li{display:flex;gap:13px;align-items:center;font-size:.9rem;line-height:1.35}
+.faixa li .icone{width:30px;height:30px;color:var(--ouro)}
+.faixa b{display:block;font-size:1rem}
+
+section.bloco{padding:84px 0}
+.cabeca{text-align:center;max-width:620px;margin:0 auto 46px}
+.cabeca p{color:var(--cafe-2);margin-top:12px}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--branco);border:1px solid var(--linha);border-radius:var(--raio);padding:30px 26px 26px;box-shadow:var(--sombra);display:flex;flex-direction:column;gap:10px;transition:transform .2s}
+.card:hover{transform:translateY(-5px)}
+.desenho{width:92px;height:92px;border-radius:50%;background:var(--creme-2);display:grid;place-items:center;margin-bottom:6px}
+.desenho svg{width:60px;height:60px;fill:none;stroke:var(--vinho);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.desenho .cor{fill:var(--ouro)}
+.desenho .cor2{fill:#f6c9a0}
+.card p{color:var(--cafe-2);font-size:.96rem;flex:1}
+.card a{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--framboesa);text-decoration:none;font-size:.92rem}
+.card a:hover{text-decoration:underline}
+
+/* encomendas */
+.encomendas{background:var(--creme-2)}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.passos{list-style:none;margin-top:28px;display:grid;gap:18px;counter-reset:p}
+.passos li{counter-increment:p;display:flex;gap:16px;align-items:flex-start}
+.passos li::before{content:counter(p);width:36px;height:36px;border-radius:50%;background:var(--ouro);color:var(--vinho-esc);font-family:Fraunces,serif;font-weight:700;display:grid;place-items:center;flex:none}
+form{background:#fff;border-radius:28px;padding:32px;box-shadow:var(--sombra);display:grid;grid-template-columns:1fr 1fr;gap:16px;border:1px solid var(--linha)}
+form h3,form .inteiro{grid-column:1/-1}
+label{display:grid;gap:6px;font-weight:700;font-size:.88rem;min-width:0}
+input,select,textarea{font:inherit;font-size:1rem;color:var(--cafe);background:var(--creme);border:1.5px solid var(--linha);border-radius:12px;padding:11px 13px;width:100%;min-width:0}
+textarea{resize:vertical;min-height:86px}
+form small{grid-column:1/-1;text-align:center;color:var(--cafe-2);font-size:.82rem}
+
+/* a casa */
+.motivos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.motivo{border-top:4px solid var(--laranja);background:#fff;border-radius:6px 6px var(--raio) var(--raio);padding:28px 26px;box-shadow:var(--sombra)}
+.motivo p{color:var(--cafe-2);margin-top:8px}
+.instagram{margin-top:34px;border-radius:28px;background:linear-gradient(120deg,var(--vinho),var(--vinho-esc));color:#fff6e6;padding:34px 38px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.instagram h3{color:#fff;font-size:1.5rem}
+.instagram p{color:#f6dcc9}
+
+/* visite */
+.visite{background:#fff;border-top:1px solid var(--linha)}
+.visite .duas{align-items:stretch}
+.info{list-style:none;margin:26px 0}
+.info li{display:flex;gap:15px;padding:16px 0;border-bottom:1px solid var(--linha)}
+.info .icone{width:24px;height:24px;color:var(--laranja);margin-top:3px}
+.info b{display:block;color:var(--vinho-esc)}
+.info a{text-underline-offset:3px}
+.mapa{border-radius:28px;overflow:hidden;border:1px solid var(--linha);min-height:420px;background:var(--creme-2)}
+.mapa iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+
+footer{background:var(--vinho-esc);color:#f2d9c4;text-align:center;padding:46px 0 96px;font-size:.92rem}
+footer .script{display:block;color:var(--ouro);font-size:1.5rem;margin-bottom:12px}
+footer .previa{opacity:.7;font-size:.8rem;margin-top:16px}
+
+.flutua{position:fixed;right:18px;bottom:18px;width:60px;height:60px;border-radius:50%;background:#22a954;color:#fff;display:grid;place-items:center;box-shadow:0 12px 26px -8px rgba(0,0,0,.4);z-index:30}
+.flutua .icone{width:32px;height:32px}
+
+@media (max-width:920px){
+  nav{display:none}
+  .hero-grade,.duas{grid-template-columns:minmax(0,1fr);gap:36px}
+  .hero-grade{padding:28px 0 56px;text-align:center}
+  .hero p.lead{margin-inline:auto}
+  .botoes{justify-content:center}
+  .nota{justify-content:center}
+  .selo{width:min(360px,100%)}
+  .faixa ul{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:1fr 1fr}
+  .motivos{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  section.bloco{padding:60px 0}
+  .cards,form{grid-template-columns:minmax(0,1fr)}
+  form{padding:24px 18px}
+  .faixa ul{grid-template-columns:1fr}
+  .botoes .btn{width:100%}
+  .marca-nome small{display:none}
+  .marca-nome b{font-size:.98rem}
+  .marca-selo{width:40px;height:40px;border-width:4px;font-size:1rem}
+  .topo{gap:8px}
+  .topo .btn{padding:9px 14px}
+  .instagram{padding:28px 22px}
+  .instagram .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .vapor{animation:none}
+  .btn,.card{transition:none}
+}
+</style>
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.200s.9 2.500 1 2.700c.1.2 1.8 2.800 4.400 3.900 1.600.7 2.300.8 3.100.6.500-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.2-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><path d="M7.500 2h9A5.500 5.500 0 0 1 22 7.500v9a5.500 5.500 0 0 1-5.500 5.500h-9A5.500 5.500 0 0 1 2 16.500v-9A5.500 5.500 0 0 1 7.500 2Zm0 2A3.500 3.500 0 0 0 4 7.500v9A3.500 3.500 0 0 0 7.500 20h9a3.500 3.500 0 0 0 3.500-3.500v-9A3.500 3.500 0 0 0 16.500 4h-9ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.300-3.500a1.200 1.200 0 1 1 0 2.400 1.200 1.200 0 0 1 0-2.400Z"/></symbol>
+  <symbol id="i-pino" viewBox="0 0 24 24"><path d="M12 2a8 8 0 0 0-8 8c0 5.400 7 11.500 7.300 11.800a1 1 0 0 0 1.400 0C13 21.500 20 15.400 20 10a8 8 0 0 0-8-8Zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z"/></symbol>
+  <symbol id="i-relogio" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 10.400V6.500h-2v7.100l4.600 2.800 1-1.700-3.600-2.300Z"/></symbol>
+  <symbol id="i-fone" viewBox="0 0 24 24"><path d="M6.600 10.800a15 15 0 0 0 6.600 6.600l2.200-2.200c.3-.3.700-.4 1.100-.2 1.200.4 2.400.6 3.600.6.500 0 1 .4 1 1V20c0 .600-.5 1-1 1A17 17 0 0 1 3 4c0-.600.4-1 1-1h3.500c.600 0 1 .400 1 1 0 1.200.2 2.500.6 3.600.1.4 0 .8-.2 1.100l-2.300 2.100Z"/></symbol>
+  <symbol id="i-pata" viewBox="0 0 24 24"><circle cx="5" cy="10" r="2.300"/><circle cx="9.300" cy="5.500" r="2.300"/><circle cx="14.700" cy="5.500" r="2.300"/><circle cx="19" cy="10" r="2.300"/><path d="M12 11c-3 0-6.500 4.500-6.500 7.200 0 1.800 1.400 2.800 3 2.800 1.300 0 2.200-.7 3.500-.7s2.200.7 3.500.7c1.600 0 3-1 3-2.800C18.500 15.500 15 11 12 11Z"/></symbol>
+  <symbol id="i-acesso" viewBox="0 0 24 24"><circle cx="11" cy="4" r="2.200"/><path d="M9.500 7.500h2.600v4.200h5l2.900 6-1.9.9-2.300-4.800H9.500V7.500ZM8 11v2.200a4 4 0 1 0 5 5.300h2.200A6 6 0 1 1 8 11Z"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap topo">
+    <a class="marca" href="#inicio" aria-label="Panificadora e Confeitaria da Léia, início">
+      <span class="marca-selo" aria-hidden="true">L</span>
+      <span class="marca-nome"><b>Léia</b><small>Panificadora &amp; Confeitaria</small></span>
+    </a>
+    <nav aria-label="Principal">
+      <a href="#delicias">Delícias</a>
+      <a href="#encomendas">Encomendas</a>
+      <a href="#casa">A casa</a>
+      <a href="#visite">Onde estamos</a>
+    </nav>
+    <a class="btn btn-vinho" target="_blank" rel="noopener" href="https://wa.me/5547997274979?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido."><svg class="icone"><use href="#i-zap"/></svg> WhatsApp</a>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="toldo" aria-hidden="true"></div>
+
+  <section class="hero">
+    <div class="wrap hero-grade">
+      <div>
+        <p class="status" id="status"><i></i><span>Todos os dias, das 6h30 às 20h30</span></p>
+        <h1>Um bom café, <span class="script">o seu melhor remédio.</span></h1>
+        <p class="lead">Pães, bolos, tortas, doces e salgados feitos com carinho, todos os dias, no Centro de Barra Velha, pertinho do mar.</p>
+        <div class="botoes">
+          <a class="btn btn-vinho" target="_blank" rel="noopener" href="https://wa.me/5547997274979?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20fazer%20uma%20encomenda."><svg class="icone"><use href="#i-zap"/></svg> Fazer encomenda</a>
+          <a class="btn btn-linha" href="#visite"><svg class="icone"><use href="#i-pino"/></svg> Como chegar</a>
+        </div>
+        <a class="nota" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Panificadora+e+Confeitaria+da+L%C3%A9ia+Barra+Velha">
+          <strong>4,3</strong>
+          <span class="estrelas" aria-hidden="true">★★★★★</span>
+          <u>mais de 1.100 avaliações no Google</u>
+        </a>
+      </div>
+
+      <svg class="selo" viewBox="0 0 440 440" role="img" aria-label="Selo da Léia com uma xícara de café: um bom café, o seu melhor remédio">
+        <circle cx="220" cy="220" r="214" fill="#f5b51b"/>
+        <circle cx="220" cy="220" r="164" fill="#fff8e8"/>
+        <circle cx="220" cy="220" r="154" fill="none" stroke="#b3263a" stroke-width="3" stroke-dasharray="1 11" stroke-linecap="round"/>
+        <path id="arco" d="M 40 220 A 180 180 0 0 1 400 220" fill="none"/>
+        <path id="arco2" d="M 24 220 A 196 196 0 0 0 416 220" fill="none"/>
+        <g font-family="Nunito,sans-serif" font-weight="800" font-size="25" letter-spacing="3" fill="#5a141b">
+          <text><textPath href="#arco" startOffset="50%" text-anchor="middle">PANIFICADORA E CONFEITARIA</textPath></text>
+          <text><textPath href="#arco2" startOffset="50%" text-anchor="middle">★ BARRA VELHA · SC ★</textPath></text>
+        </g>
+        <text x="220" y="178" text-anchor="middle" font-family="Pacifico,cursive" font-size="92" fill="#b3263a">Léia</text>
+        <g fill="none" stroke="#e8782a" stroke-width="7" stroke-linecap="round">
+          <path class="vapor" d="M193 236c-12-14 12-18 0-34"/>
+          <path class="vapor" d="M220 236c-12-14 12-18 0-34"/>
+          <path class="vapor" d="M247 236c-12-14 12-18 0-34"/>
+        </g>
+        <path d="M152 250h136v26c0 40-30 66-68 66s-68-26-68-66z" fill="#7a1f26"/>
+        <path d="M287 262h9c17 0 27 10 27 22s-13 27-40 25" fill="none" stroke="#7a1f26" stroke-width="11" stroke-linecap="round"/>
+        <ellipse cx="220" cy="251" rx="68" ry="10" fill="#5a141b"/>
+        <ellipse cx="220" cy="251" rx="57" ry="6" fill="#9a5b33"/>
+        <path d="M220 312c-17-10-24-18-21-27 3-8 15-8 21 1 6-9 18-9 21-1 3 9-4 17-21 27z" fill="#fff8e8"/>
+        <path d="M132 348q88 22 176 0" fill="none" stroke="#7a1f26" stroke-width="9" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </section>
+
+  <div class="faixa">
+    <ul class="wrap">
+      <li><svg class="icone"><use href="#i-relogio"/></svg><span><b>Todos os dias</b>das 6h30 às 20h30</span></li>
+      <li><svg class="icone"><use href="#i-zap"/></svg><span><b>Encomendas</b>pelo WhatsApp</span></li>
+      <li><svg class="icone"><use href="#i-pata"/></svg><span><b>Pet friendly</b>seu bichinho é bem-vindo</span></li>
+      <li><svg class="icone"><use href="#i-acesso"/></svg><span><b>Acessível</b>entrada, mesas e banheiro</span></li>
+    </ul>
+  </div>
+
+  <section class="bloco" id="delicias">
+    <div class="wrap">
+      <div class="cabeca">
+        <span class="sobre-titulo">Do nosso forno</span>
+        <h2>O que você encontra na Léia</h2>
+        <p>Do pão do café da manhã ao bolo da comemoração. Chame no WhatsApp para saber o que tem hoje e os valores.</p>
+      </div>
+      <div class="cards">
+
+        <article class="card">
+          <div class="desenho"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="cor" d="M8 30c0-10 11-16 24-16s24 6 24 16c0 4-3 6-6 7v11a3 3 0 0 1-3 3H17a3 3 0 0 1-3-3V37c-3-1-6-3-6-7z"/><path d="M23 22l-5 10M35 21l-5 11M47 23l-5 10"/></svg></div>
+          <h3>Pães</h3>
+          <p>Pão francês, pães doces e caseiros para a mesa de casa.</p>
+          <a data-pedido="pães" href="https://wa.me/5547997274979"><svg class="icone"><use href="#i-zap"/></svg> Perguntar</a>
+        </article>
+
+        <article class="card">
+          <div class="desenho"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="cor2" d="M12 32h40v20H12z"/><path class="cor" d="M12 32h40v6c-3 0-3 4-7 4s-3-4-7-4-2 4-6 4-2-4-6-4-3 4-7 4-4-4-7-4z"/><path d="M8 52h48M32 32V20"/><path class="cor" d="M32 8c4 4 4 9 0 9s-4-5 0-9z"/></svg></div>
+          <h3>Bolos</h3>
+          <p>Bolos para o café da tarde e para festejar quem você ama.</p>
+          <a data-pedido="bolos" href="https://wa.me/5547997274979"><svg class="icone"><use href="#i-zap"/></svg> Perguntar</a>
+        </article>
+
+        <article class="card">
+          <div class="desenho"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="cor2" d="M10 36l36-14 8 10v18H10z"/><path d="M10 36h44M10 43h44"/><circle class="cor" cx="42" cy="18" r="6"/><path d="M42 12c1-4 4-5 7-5"/></svg></div>
+          <h3>Tortas</h3>
+          <p>Tortas por fatia ou inteiras, como a querida torta alemã.</p>
+          <a data-pedido="tortas" href="https://wa.me/5547997274979"><svg class="icone"><use href="#i-zap"/></svg> Perguntar</a>
+        </article>
+
+        <article class="card">
+          <div class="desenho"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="cor" d="M14 36h36l-5 18H19z"/><path d="M26 40l2 12M38 40l-2 12"/><path class="cor2" d="M14 36c-5-7 1-13 8-11-1-9 8-14 14-9 8-3 14 4 10 10 7 0 9 6 4 10z"/></svg></div>
+          <h3>Doces</h3>
+          <p>Vitrine cheia de doces para adoçar o dia ou levar de presente.</p>
+          <a data-pedido="doces" href="https://wa.me/5547997274979"><svg class="icone"><use href="#i-zap"/></svg> Perguntar</a>
+        </article>
+
+        <article class="card">
+          <div class="desenho"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="cor" d="M32 8c6 12 20 22 20 33 0 10-9 15-20 15s-20-5-20-15c0-11 14-21 20-33z"/><path d="M24 36l2 2M36 32l2 1M31 45l2 1M41 43l1 2M22 47l2 1"/></svg></div>
+          <h3>Salgados</h3>
+          <p>Salgados para o lanche rápido ou para a sua festa.</p>
+          <a data-pedido="salgados" href="https://wa.me/5547997274979"><svg class="icone"><use href="#i-zap"/></svg> Perguntar</a>
+        </article>
+
+        <article class="card">
+          <div class="desenho"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="cor" d="M12 28h32v12c0 9-7 15-16 15s-16-6-16-15z"/><path d="M44 32h3c11 0 9 15-4 14M10 58h38M21 20c-4-4 3-6 0-11M31 20c-4-4 3-6 0-11"/></svg></div>
+          <h3>Café e lanches</h3>
+          <p>Café passado na hora e lanches para sentar e aproveitar com calma.</p>
+          <a data-pedido="café e lanches" href="https://wa.me/5547997274979"><svg class="icone"><use href="#i-zap"/></svg> Perguntar</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco encomendas" id="encomendas">
+    <div class="wrap duas">
+      <div>
+        <span class="sobre-titulo">Para a sua festa</span>
+        <h2>Encomende sem sair de casa</h2>
+        <ol class="passos">
+          <li><span><b>Conte o que precisa.</b><br>Bolo, torta, docinhos ou salgados.</span></li>
+          <li><span><b>Envie pelo WhatsApp.</b><br>A mensagem já vai pronta, é só tocar em enviar.</span></li>
+          <li><span><b>Combine os detalhes.</b><br>A equipe confirma valores, disponibilidade e retirada.</span></li>
+        </ol>
+      </div>
+
+      <form id="pedido">
+        <h3>Montar minha encomenda</h3>
+        <label class="inteiro">Seu nome
+          <input name="nome" autocomplete="name" required>
+        </label>
+        <label>O que você quer
+          <select name="produto">
+            <option>Bolo</option>
+            <option>Torta</option>
+            <option>Docinhos</option>
+            <option>Salgados</option>
+            <option>Bolo, doces e salgados</option>
+            <option>Outro pedido</option>
+          </select>
+        </label>
+        <label>Para quantas pessoas
+          <input name="pessoas" type="number" min="1" inputmode="numeric">
+        </label>
+        <label class="inteiro">Para que dia
+          <input name="data" type="date">
+        </label>
+        <label class="inteiro">Sabor, tema ou outros detalhes
+          <textarea name="detalhes"></textarea>
+        </label>
+        <button class="btn btn-vinho inteiro" type="submit"><svg class="icone"><use href="#i-zap"/></svg> Enviar pelo WhatsApp</button>
+        <small>Abre o WhatsApp (47) 99727-4979 com o pedido escrito.</small>
+      </form>
+    </div>
+  </section>
+
+  <section class="bloco" id="casa">
+    <div class="wrap">
+      <div class="cabeca">
+        <span class="sobre-titulo">Sente-se, a casa é sua</span>
+        <h2>Aquele cantinho para o café</h2>
+        <p>Um lugar para começar o dia, fazer uma pausa à tarde ou passar na volta da praia.</p>
+      </div>
+      <div class="motivos">
+        <div class="motivo">
+          <h3>Cedinho já tem café</h3>
+          <p>Portas abertas às 6h30, todos os dias, inclusive sábado e domingo.</p>
+        </div>
+        <div class="motivo">
+          <h3>Pertinho do mar</h3>
+          <p>Na Av. Santa Catarina, no Centro de Barra Velha, fácil de encontrar.</p>
+        </div>
+        <div class="motivo">
+          <h3>Para todo mundo</h3>
+          <p>Com mesas, acessibilidade para cadeira de rodas e espaço pet friendly.</p>
+        </div>
+      </div>
+      <div class="instagram">
+        <div>
+          <h3>Acompanhe no Instagram</h3>
+          <p>@panificadoraeconfeitarialeia · novidades, bolos e tortas.</p>
+        </div>
+        <a class="btn btn-ouro" target="_blank" rel="noopener" href="https://www.instagram.com/panificadoraeconfeitarialeia/"><svg class="icone"><use href="#i-insta"/></svg> Seguir a Léia</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco visite" id="visite">
+    <div class="wrap duas">
+      <div>
+        <span class="sobre-titulo">Venha nos visitar</span>
+        <h2>Onde estamos</h2>
+        <ul class="info">
+          <li><svg class="icone"><use href="#i-pino"/></svg><div><b>Endereço</b>Av. Santa Catarina, 55 · Centro<br>Barra Velha, SC · 88390-000</div></li>
+          <li><svg class="icone"><use href="#i-relogio"/></svg><div><b>Horário</b>Segunda a domingo, das 6h30 às 20h30</div></li>
+          <li><svg class="icone"><use href="#i-zap"/></svg><div><b>WhatsApp</b><a target="_blank" rel="noopener" href="https://wa.me/5547997274979">(47) 99727-4979</a></div></li>
+          <li><svg class="icone"><use href="#i-fone"/></svg><div><b>Telefone</b><a href="tel:+554734562166">(47) 3456-2166</a></div></li>
+          <li><svg class="icone"><use href="#i-insta"/></svg><div><b>Instagram</b><a target="_blank" rel="noopener" href="https://www.instagram.com/panificadoraeconfeitarialeia/">@panificadoraeconfeitarialeia</a></div></li>
+        </ul>
+        <a class="btn btn-vinho" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Panificadora+e+Confeitaria+da+L%C3%A9ia,+Av.+Santa+Catarina,+55,+Barra+Velha+-+SC"><svg class="icone"><use href="#i-pino"/></svg> Traçar rota</a>
+      </div>
+      <div class="mapa">
+        <iframe title="Mapa com a localização da Panificadora e Confeitaria da Léia" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Panificadora%20e%20Confeitaria%20da%20L%C3%A9ia%2C%20Av.%20Santa%20Catarina%2C%2055%2C%20Barra%20Velha%20-%20SC&amp;z=17&amp;hl=pt-BR&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="script">Um bom café, o seu melhor remédio.</span>
+    <p>Panificadora e Confeitaria da Léia<br>Av. Santa Catarina, 55 · Centro · Barra Velha, SC</p>
+    <p class="previa">Prévia do site, feita para apresentação.</p>
+  </div>
+</footer>
+
+<a class="flutua" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp" href="https://wa.me/5547997274979?text=Ol%C3%A1!%20Vim%20pelo%20site."><svg class="icone"><use href="#i-zap"/></svg></a>
+
+<script>
+(function () {
+  var zap = 'https://wa.me/5547997274979?text=';
+
+  // Aberto ou fechado, pelo horário de Brasília (todos os dias, 6h30 às 20h30)
+  function atualizarStatus() {
+    var partes = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date());
+    var v = {};
+    partes.forEach(function (p) { v[p.type] = Number(p.value); });
+    var min = v.hour * 60 + v.minute;
+    var aberto = min >= 390 && min < 1230;
+    var el = document.getElementById('status');
+    el.className = 'status ' + (aberto ? 'aberto' : 'fechado');
+    el.querySelector('span').textContent = aberto
+      ? 'Aberto agora · fecha às 20h30'
+      : 'Fechado agora · abre às 6h30';
+  }
+  atualizarStatus();
+  setInterval(atualizarStatus, 60000);
+
+  document.querySelectorAll('[data-pedido]').forEach(function (a) {
+    a.href = zap + encodeURIComponent('Olá! Vim pelo site e quero saber sobre ' + a.dataset.pedido + '.');
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.setAttribute('aria-label', 'Perguntar sobre ' + a.dataset.pedido + ' no WhatsApp');
+  });
+
+  var form = document.getElementById('pedido');
+  var hoje = new Date();
+  hoje.setMinutes(hoje.getMinutes() - hoje.getTimezoneOffset());
+  form.elements.data.min = hoje.toISOString().slice(0, 10);
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = form.elements;
+    var linhas = [
+      'Olá! Vim pelo site e quero fazer uma encomenda.',
+      'Nome: ' + f.nome.value.trim(),
+      'Pedido: ' + f.produto.value
+    ];
+    if (f.pessoas.value) linhas.push('Pessoas: ' + f.pessoas.value);
+    if (f.data.value) linhas.push('Para o dia: ' + f.data.value.split('-').reverse().join('/'));
+    if (f.detalhes.value.trim()) linhas.push('Detalhes: ' + f.detalhes.value.trim());
+    window.open(zap + encodeURIComponent(linhas.join('\n')), '_blank', 'noopener');
+  });
+})();
+</script>
+</body>
+</html>
